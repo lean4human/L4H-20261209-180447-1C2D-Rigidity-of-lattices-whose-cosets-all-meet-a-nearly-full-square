@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-180447-1C2D-Rigidity-of-lattices-whose-cosets-all-meet-a-nearly-full-square",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge2$, $0\\le\\delta<n$, and let $L\\le\\mathbb Z^2$ be a subgroup of index $[\\mathbb Z^2:L]=n^2-\\delta$ such that every coset $z+L$ ($z\\in\\mathbb Z^2$) contains a point of $\\{0,\\dots,n-1\\}^2$. Then there exist integers $0\\le A,B<n$ and $\\epsilon\\in\\{1,-1\\}$ with $AB=\\delta$ and $L=\\mathbb Z(n,-\\epsilon B)+\\mathbb Z(-A,\\epsilon n)$.",
+          "title": "Rigidity of lattices whose cosets all meet a nearly full square",
+          "value": "A lattice whose cosets all meet an $n\\times n$ square has index at most $n^2$; when the index is only slightly smaller ($n^2-\\delta$ with $\\delta<n$) the lattice must be nearly the square lattice. This rigidity controls the relation lattice of a spanning pair in the critical even-radius range.\n\nThe proof is an elementary lattice argument: using that the index equals the absolute determinant of a basis and divides the determinant of any two lattice vectors, together with the covering property, it forces a basis of the stated shape with $AB=\\delta$. The case $\\delta=0$ recovers the full square lattice. It is applied with $n=2t$, $\\delta=2r$ to the lattice of an $s$-spanning pair in the proof of c1 and c3."
+        },
+        "zh": {
+          "statement": "设 $n\\ge2$,$0\\le\\delta<n$,$L\\le\\mathbb Z^2$ 为指数 $[\\mathbb Z^2:L]=n^2-\\delta$ 的子群,且每个陪集 $z+L$($z\\in\\mathbb Z^2$)都含 $\\{0,\\dots,n-1\\}^2$ 中的一点。则存在整数 $0\\le A,B<n$ 与 $\\epsilon\\in\\{1,-1\\}$,使 $AB=\\delta$ 且 $L=\\mathbb Z(n,-\\epsilon B)+\\mathbb Z(-A,\\epsilon n)$。",
+          "title": "覆盖近满正方形的格的刚性",
+          "value": "所有陪集都与 $n\\times n$ 正方形相交的格,其指数至多为 $n^2$;当指数仅略小($n^2-\\delta$,$\\delta<n$)时,该格必接近正方形格。这种刚性控制了临界偶半径范围内生成对的关系格。\n\n证明是初等的格论论证:利用指数等于基的行列式绝对值、且整除任意两个格向量的行列式,并结合覆盖性质,迫使格具有所述形状的基且 $AB=\\delta$。$\\delta=0$ 时即为完整正方形格。在 c1 与 c3 的证明中,取 $n=2t$,$\\delta=2r$ 应用于 $s$-生成对的格。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 5517..5743 sha256 5ac1ef01cde9d5537c4fe459e6149dd0a3225cd0a965d64908bf0dadc7609f7a",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23931730\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23931731\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 19914, \"sha256\": \"64ea5cfdeed1218940783c144c01fd4515f45497ea15a837fc19d41d4bd4c043\", \"url\": \"/api/v1/collected-papers/bajnok-beatty-original-conjecture-4-1/files/source?version=2\"}, \"work\": \"bajnok-beatty-original-conjecture-4-1\"}",
+        "revision": "9062b66a74515820c9bf91d47870b6b89b819920",
+        "sha256": "4366c78beef1461ceea07531687ab910b7f95b4bfc18c34b2af294d10954842b"
+      },
+      "state": "preparing",
+      "target_digest": "1a814d3215922893259f08b9199a7e6461ee3b619dcd87d0fbb283f763fbf559"
+    }
+  }
 }
